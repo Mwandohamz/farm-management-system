@@ -1,0 +1,474 @@
+=== Goldenlay Farm Management System ===
+
+-- Farm: Main Farm | Food in storage: 0.0kg | Total profit: ZMW 0.00 --
+1. Add animal
+2. Add crop
+3. Restock farm food
+4. Feed animal
+5. Grow crops (advance one day)
+6. Harvest crop
+7. Sell product
+8. View farm report
+9. Simulate multiple days (bonus)
+10. Create / switch farm (bonus)
+0. Exit
+Choose an option: Animal type (cow/chicken/sheep): Name: Added #1001 Daisy (Cow) - stock: 0
+
+-- Farm: Main Farm | Food in storage: 0.0kg | Total profit: ZMW 0.00 --
+1. Add animal
+2. Add crop
+3. Restock farm food
+4. Feed animal
+5. Grow crops (advance one day)
+6. Harvest crop
+7. Sell product
+8. View farm report
+9. Simulate multiple days (bonus)
+10. Create / switch farm (bonus)
+0. Exit
+Choose an option: Animal type (cow/chicken/sheep): Name: Added #1002 Clucky (Chicken) - stock: 0
+
+-- Farm: Main Farm | Food in storage: 0.0kg | Total profit: ZMW 0.00 --
+1. Add animal
+2. Add crop
+3. Restock farm food
+4. Feed animal
+5. Grow crops (advance one day)
+6. Harvest crop
+7. Sell product
+8. View farm report
+9. Simulate multiple days (bonus)
+10. Create / switch farm (bonus)
+0. Exit
+Choose an option: Animal type (cow/chicken/sheep): Name: Added #1003 Dolly (Sheep) - stock: 0
+
+-- Farm: Main Farm | Food in storage: 0.0kg | Total profit: ZMW 0.00 --
+1. Add animal
+2. Add crop
+3. Restock farm food
+4. Feed animal
+5. Grow crops (advance one day)
+6. Harvest crop
+7. Sell product
+8. View farm report
+9. Simulate multiple days (bonus)
+10. Create / switch farm (bonus)
+0. Exit
+Choose an option: Crop type (wheat/corn/vegetables): Name: Added #1004 West Field Wheat (Wheat) - stock: 0
+
+-- Farm: Main Farm | Food in storage: 0.0kg | Total profit: ZMW 0.00 --
+1. Add animal
+2. Add crop
+3. Restock farm food
+4. Feed animal
+5. Grow crops (advance one day)
+6. Harvest crop
+7. Sell product
+8. View farm report
+9. Simulate multiple days (bonus)
+10. Create / switch farm (bonus)
+0. Exit
+Choose an option: Crop type (wheat/corn/vegetables): Name: Added #1005 North Corn (Corn) - stock: 0
+
+-- Farm: Main Farm | Food in storage: 0.0kg | Total profit: ZMW 0.00 --
+1. Add animal
+2. Add crop
+3. Restock farm food
+4. Feed animal
+5. Grow crops (advance one day)
+6. Harvest crop
+7. Sell product
+8. View farm report
+9. Simulate multiple days (bonus)
+10. Create / switch farm (bonus)
+0. Exit
+Choose an option: Animal id: Feed amount (kg): Action failed: Not enough food in storage to feed Daisy: need 20.0kg, only 0.0kg in storage.
+
+-- Farm: Main Farm | Food in storage: 0.0kg | Total profit: ZMW 0.00 --
+1. Add animal
+2. Add crop
+3. Restock farm food
+4. Feed animal
+5. Grow crops (advance one day)
+6. Harvest crop
+7. Sell product
+8. View farm report
+9. Simulate multiple days (bonus)
+10. Create / switch farm (bonus)
+0. Exit
+Choose an option: Amount of food to add to storage (kg): Storage now holds 50.0kg of food.
+
+-- Farm: Main Farm | Food in storage: 50.0kg | Total profit: ZMW 0.00 --
+1. Add animal
+2. Add crop
+3. Restock farm food
+4. Feed animal
+5. Grow crops (advance one day)
+6. Harvest crop
+7. Sell product
+8. View farm report
+9. Simulate multiple days (bonus)
+10. Create / switch farm (bonus)
+0. Exit
+Choose an option: Animal id: Feed amount (kg): Action failed: Feed amount must be greater than 0 (got -5.0).
+
+-- Farm: Main Farm | Food in storage: 50.0kg | Total profit: ZMW 0.00 --
+1. Add animal
+2. Add crop
+3. Restock farm food
+4. Feed animal
+5. Grow crops (advance one day)
+6. Harvest crop
+7. Sell product
+8. View farm report
+9. Simulate multiple days (bonus)
+10. Create / switch farm (bonus)
+0. Exit
+Choose an option: Animal id: Feed amount (kg): Daisy says: Moo!
+Daisy was fed 20.0kg and produced more Milk.
+
+-- Farm: Main Farm | Food in storage: 30.0kg | Total profit: ZMW 0.00 --
+1. Add animal
+2. Add crop
+3. Restock farm food
+4. Feed animal
+5. Grow crops (advance one day)
+6. Harvest crop
+7. Sell product
+8. View farm report
+9. Simulate multiple days (bonus)
+10. Create / switch farm (bonus)
+0. Exit
+Choose an option: Animal id: Feed amount (kg): Clucky says: Cluck cluck!
+Clucky was fed 5.0kg and produced more Eggs.
+
+-- Farm: Main Farm | Food in storage: 25.0kg | Total profit: ZMW 0.00 --
+1. Add animal
+2. Add crop
+3. Restock farm food
+4. Feed animal
+5. Grow crops (advance one day)
+6. Harvest crop
+7. Sell product
+8. View farm report
+9. Simulate multiple days (bonus)
+10. Create / switch farm (bonus)
+0. Exit
+Choose an option: Animal id: Feed amount (kg): Dolly says: Baa!
+Dolly was fed 10.0kg and produced more Wool.
+
+-- Farm: Main Farm | Food in storage: 15.0kg | Total profit: ZMW 0.00 --
+1. Add animal
+2. Add crop
+3. Restock farm food
+4. Feed animal
+5. Grow crops (advance one day)
+6. Harvest crop
+7. Sell product
+8. View farm report
+9. Simulate multiple days (bonus)
+10. Create / switch farm (bonus)
+0. Exit
+Choose an option: Crop id: Action failed: West Field Wheat is not ready to harvest yet (0/5 days grown).
+
+-- Farm: Main Farm | Food in storage: 15.0kg | Total profit: ZMW 0.00 --
+1. Add animal
+2. Add crop
+3. Restock farm food
+4. Feed animal
+5. Grow crops (advance one day)
+6. Harvest crop
+7. Sell product
+8. View farm report
+9. Simulate multiple days (bonus)
+10. Create / switch farm (bonus)
+0. Exit
+Choose an option: All crops on Main Farm advanced by one day.
+
+-- Farm: Main Farm | Food in storage: 15.0kg | Total profit: ZMW 0.00 --
+1. Add animal
+2. Add crop
+3. Restock farm food
+4. Feed animal
+5. Grow crops (advance one day)
+6. Harvest crop
+7. Sell product
+8. View farm report
+9. Simulate multiple days (bonus)
+10. Create / switch farm (bonus)
+0. Exit
+Choose an option: All crops on Main Farm advanced by one day.
+
+-- Farm: Main Farm | Food in storage: 15.0kg | Total profit: ZMW 0.00 --
+1. Add animal
+2. Add crop
+3. Restock farm food
+4. Feed animal
+5. Grow crops (advance one day)
+6. Harvest crop
+7. Sell product
+8. View farm report
+9. Simulate multiple days (bonus)
+10. Create / switch farm (bonus)
+0. Exit
+Choose an option: All crops on Main Farm advanced by one day.
+
+-- Farm: Main Farm | Food in storage: 15.0kg | Total profit: ZMW 0.00 --
+1. Add animal
+2. Add crop
+3. Restock farm food
+4. Feed animal
+5. Grow crops (advance one day)
+6. Harvest crop
+7. Sell product
+8. View farm report
+9. Simulate multiple days (bonus)
+10. Create / switch farm (bonus)
+0. Exit
+Choose an option: All crops on Main Farm advanced by one day.
+
+-- Farm: Main Farm | Food in storage: 15.0kg | Total profit: ZMW 0.00 --
+1. Add animal
+2. Add crop
+3. Restock farm food
+4. Feed animal
+5. Grow crops (advance one day)
+6. Harvest crop
+7. Sell product
+8. View farm report
+9. Simulate multiple days (bonus)
+10. Create / switch farm (bonus)
+0. Exit
+Choose an option: All crops on Main Farm advanced by one day.
+
+-- Farm: Main Farm | Food in storage: 15.0kg | Total profit: ZMW 0.00 --
+1. Add animal
+2. Add crop
+3. Restock farm food
+4. Feed animal
+5. Grow crops (advance one day)
+6. Harvest crop
+7. Sell product
+8. View farm report
+9. Simulate multiple days (bonus)
+10. Create / switch farm (bonus)
+0. Exit
+Choose an option: Crop id: Harvested! Product: Grain
+
+-- Farm: Main Farm | Food in storage: 15.0kg | Total profit: ZMW 0.00 --
+1. Add animal
+2. Add crop
+3. Restock farm food
+4. Feed animal
+5. Grow crops (advance one day)
+6. Harvest crop
+7. Sell product
+8. View farm report
+9. Simulate multiple days (bonus)
+10. Create / switch farm (bonus)
+0. Exit
+Choose an option: Crop id: Harvested! Product: CornCobs
+
+-- Farm: Main Farm | Food in storage: 15.0kg | Total profit: ZMW 0.00 --
+1. Add animal
+2. Add crop
+3. Restock farm food
+4. Feed animal
+5. Grow crops (advance one day)
+6. Harvest crop
+7. Sell product
+8. View farm report
+9. Simulate multiple days (bonus)
+10. Create / switch farm (bonus)
+0. Exit
+Choose an option: Entity id (animal or crop): Quantity to sell: Action failed: Cannot sell 9999 unit(s) of West Field Wheat - only 50 in stock.
+
+-- Farm: Main Farm | Food in storage: 15.0kg | Total profit: ZMW 0.00 --
+1. Add animal
+2. Add crop
+3. Restock farm food
+4. Feed animal
+5. Grow crops (advance one day)
+6. Harvest crop
+7. Sell product
+8. View farm report
+9. Simulate multiple days (bonus)
+10. Create / switch farm (bonus)
+0. Exit
+Choose an option: Entity id (animal or crop): Quantity to sell: Sold 30 unit(s). Profit: ZMW 360.00
+
+-- Farm: Main Farm | Food in storage: 15.0kg | Total profit: ZMW 360.00 --
+1. Add animal
+2. Add crop
+3. Restock farm food
+4. Feed animal
+5. Grow crops (advance one day)
+6. Harvest crop
+7. Sell product
+8. View farm report
+9. Simulate multiple days (bonus)
+10. Create / switch farm (bonus)
+0. Exit
+Choose an option: Entity id (animal or crop): Quantity to sell: Sold 10 unit(s). Profit: ZMW 80.00
+
+-- Farm: Main Farm | Food in storage: 15.0kg | Total profit: ZMW 440.00 --
+1. Add animal
+2. Add crop
+3. Restock farm food
+4. Feed animal
+5. Grow crops (advance one day)
+6. Harvest crop
+7. Sell product
+8. View farm report
+9. Simulate multiple days (bonus)
+10. Create / switch farm (bonus)
+0. Exit
+Choose an option: Entity id (animal or crop): Quantity to sell: Sold 8 unit(s). Profit: ZMW 120.00
+
+-- Farm: Main Farm | Food in storage: 15.0kg | Total profit: ZMW 560.00 --
+1. Add animal
+2. Add crop
+3. Restock farm food
+4. Feed animal
+5. Grow crops (advance one day)
+6. Harvest crop
+7. Sell product
+8. View farm report
+9. Simulate multiple days (bonus)
+10. Create / switch farm (bonus)
+0. Exit
+Choose an option: ===== Farm Report: Main Farm =====
+Food in storage: 15.0kg
+-- Animals --
+  #1001 Daisy (Cow) - stock: 2
+     [2026-12-30] FEED - qty: 20
+     [2026-12-30] SELL - qty: 8
+  #1002 Clucky (Chicken) - stock: 5
+     [2026-12-30] FEED - qty: 5
+  #1003 Dolly (Sheep) - stock: 2
+     [2026-12-30] FEED - qty: 10
+-- Crops --
+  #1004 West Field Wheat (Wheat) - stock: 20 [growing 0/5 days]
+     [2026-12-30] HARVEST - qty: 50
+     [2026-12-30] SELL - qty: 30
+  #1005 North Corn (Corn) - stock: 30 [growing 0/4 days]
+     [2026-12-30] HARVEST - qty: 40
+     [2026-12-30] SELL - qty: 10
+Total profit so far: ZMW 560.00
+
+
+-- Farm: Main Farm | Food in storage: 15.0kg | Total profit: ZMW 560.00 --
+1. Add animal
+2. Add crop
+3. Restock farm food
+4. Feed animal
+5. Grow crops (advance one day)
+6. Harvest crop
+7. Sell product
+8. View farm report
+9. Simulate multiple days (bonus)
+10. Create / switch farm (bonus)
+0. Exit
+Choose an option: How many days to simulate? Daily feed ration per animal (kg): Day 1 complete: crops grew, animals fed their daily ration.
+Day 2: could not auto-feed Daisy - Not enough food in storage to feed Daisy: need 5.0kg, only 0.0kg in storage.
+Day 2: could not auto-feed Clucky - Not enough food in storage to feed Clucky: need 5.0kg, only 0.0kg in storage.
+Day 2: could not auto-feed Dolly - Not enough food in storage to feed Dolly: need 5.0kg, only 0.0kg in storage.
+Day 2 complete: crops grew, animals fed their daily ration.
+
+-- Farm: Main Farm | Food in storage: 0.0kg | Total profit: ZMW 560.00 --
+1. Add animal
+2. Add crop
+3. Restock farm food
+4. Feed animal
+5. Grow crops (advance one day)
+6. Harvest crop
+7. Sell product
+8. View farm report
+9. Simulate multiple days (bonus)
+10. Create / switch farm (bonus)
+0. Exit
+Choose an option: ===== Farm Report: Main Farm =====
+Food in storage: 0.0kg
+-- Animals --
+  #1001 Daisy (Cow) - stock: 12
+     [2026-12-30] FEED - qty: 20
+     [2026-12-30] SELL - qty: 8
+     [2026-12-30] FEED - qty: 5
+  #1002 Clucky (Chicken) - stock: 10
+     [2026-12-30] FEED - qty: 5
+     [2026-12-30] FEED - qty: 5
+  #1003 Dolly (Sheep) - stock: 4
+     [2026-12-30] FEED - qty: 10
+     [2026-12-30] FEED - qty: 5
+-- Crops --
+  #1004 West Field Wheat (Wheat) - stock: 20 [growing 2/5 days]
+     [2026-12-30] HARVEST - qty: 50
+     [2026-12-30] SELL - qty: 30
+  #1005 North Corn (Corn) - stock: 30 [growing 2/4 days]
+     [2026-12-30] HARVEST - qty: 40
+     [2026-12-30] SELL - qty: 10
+Total profit so far: ZMW 560.00
+
+
+-- Farm: Main Farm | Food in storage: 0.0kg | Total profit: ZMW 560.00 --
+1. Add animal
+2. Add crop
+3. Restock farm food
+4. Feed animal
+5. Grow crops (advance one day)
+6. Harvest crop
+7. Sell product
+8. View farm report
+9. Simulate multiple days (bonus)
+10. Create / switch farm (bonus)
+0. Exit
+Choose an option: Farm name to switch to or create: Now managing farm: North Farm
+
+-- Farm: North Farm | Food in storage: 0.0kg | Total profit: ZMW 0.00 --
+1. Add animal
+2. Add crop
+3. Restock farm food
+4. Feed animal
+5. Grow crops (advance one day)
+6. Harvest crop
+7. Sell product
+8. View farm report
+9. Simulate multiple days (bonus)
+10. Create / switch farm (bonus)
+0. Exit
+Choose an option: Animal type (cow/chicken/sheep): Name: Added #1006 Bessie (Cow) - stock: 0
+
+-- Farm: North Farm | Food in storage: 0.0kg | Total profit: ZMW 0.00 --
+1. Add animal
+2. Add crop
+3. Restock farm food
+4. Feed animal
+5. Grow crops (advance one day)
+6. Harvest crop
+7. Sell product
+8. View farm report
+9. Simulate multiple days (bonus)
+10. Create / switch farm (bonus)
+0. Exit
+Choose an option: ===== Farm Report: North Farm =====
+Food in storage: 0.0kg
+-- Animals --
+  #1006 Bessie (Cow) - stock: 0
+-- Crops --
+  (none)
+Total profit so far: ZMW 0.00
+
+
+-- Farm: North Farm | Food in storage: 0.0kg | Total profit: ZMW 0.00 --
+1. Add animal
+2. Add crop
+3. Restock farm food
+4. Feed animal
+5. Grow crops (advance one day)
+6. Harvest crop
+7. Sell product
+8. View farm report
+9. Simulate multiple days (bonus)
+10. Create / switch farm (bonus)
+0. Exit
+Choose an option: Goodbye from North Farm!
