@@ -1,8 +1,7 @@
 # Farm Management System — Design Explanation
 
 This explains, in plain language, how the system is put together and
-why it's built the way it is — written so you can walk through any
-part of it confidently if asked.
+why it's built the way it is.
 
 ## 1. The big picture
 
@@ -28,9 +27,9 @@ Action/ActionType -- a FarmEntity *has a* list of these (its history)
 
 ## 2. Where each required OOP concept actually lives
 
-**Abstraction & Inheritance** — `FarmEntity` is `abstract`: you can
-never create a bare `FarmEntity`, only a concrete thing like `Cow` or
-`Wheat`. It holds what's common to *everything* on the farm: an id, a
+**Abstraction & Inheritance** — `FarmEntity` is `abstract`, so it can
+never be instantiated directly — only a concrete class like `Cow` or
+`Wheat` can be created. It holds what's common to *everything* on the farm: an id, a
 name, a stock count, and a history. `Animal` and `Crop` are also
 abstract — they add what's common to *their* branch only (feeding and
 sound for animals; growing and harvesting for crops), but still don't
@@ -76,13 +75,13 @@ one specific failure:
   hasn't finished growing yet.
 
 All three are caught in `Main`'s menu loop and printed as a friendly
-"Action failed: ..." message rather than crashing the program — you
-can see this happen three separate times in `sample-console-output.txt`
+"Action failed: ..." message rather than crashing the program. This
+is demonstrated three separate times in `sample-console-output.txt`
 (lines ~85, ~113, ~172, ~284), plus the day-simulation bonus feature
 catching `InsufficientFoodException` per-animal so one hungry animal
 doesn't stop the whole simulated day.
 
-## 3. Design decisions worth knowing (in case you're asked "why?")
+## 3. Key design decisions
 
 - **Food is a farm resource, not a per-animal one.** The brief's own
   example is "feeding with insufficient food" — that's a statement
